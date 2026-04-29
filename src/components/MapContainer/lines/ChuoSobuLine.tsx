@@ -135,6 +135,71 @@ export default function ChuoSobuLine() {
         length={60}
         linesPrefix={["JB"]}
       />
+      <Connector
+        alignment="horizontal"
+        startX={860}
+        startY={550}
+        linesPrefix={["JB"]}
+      />
+      <LineIcon
+        startX={880}
+        startY={530}
+        linePrefix="JB"
+        stationNumber="21"
+        title="Ryōgoku"
+      />
+      <Connector
+        alignment="horizontal"
+        startX={920}
+        startY={550}
+        linesPrefix={["JB"]}
+      />
+      <LineIcon
+        startX={940}
+        startY={530}
+        linePrefix="JB"
+        stationNumber="22"
+        title="Kinshichō"
+      />
+      <Connector
+        alignment="horizontal"
+        startX={980}
+        startY={550}
+        linesPrefix={["JB"]}
+      />
+      <LineIcon
+        startX={1000}
+        startY={530}
+        linePrefix="JB"
+        stationNumber="23"
+        title="Kameido"
+      />
+      <Connector
+        alignment="horizontal"
+        startX={1040}
+        startY={550}
+        linesPrefix={["JB"]}
+      />
+      <LineIcon
+        startX={1060}
+        startY={530}
+        linePrefix="JB"
+        stationNumber="24"
+        title="Hirai"
+      />
+      <Connector
+        alignment="horizontal"
+        startX={1100}
+        startY={550}
+        linesPrefix={["JB"]}
+      />
+      <LineIcon
+        startX={1120}
+        startY={530}
+        linePrefix="JB"
+        stationNumber="25"
+        title="Shin-Koiwa"
+      />
     </>
   );
 }

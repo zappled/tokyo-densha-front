@@ -35,6 +35,7 @@ export default function ArcConnector({
 
   return linesPrefix.map((trainLine, index) => (
     <path
+      key={index}
       d={`
       M ${positions.startX + index * thickness} ${
         positions.startY + index * thickness

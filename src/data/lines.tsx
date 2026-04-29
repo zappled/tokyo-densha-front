@@ -11,3 +11,12 @@ export const lineData: ILine[] = [
     ],
   },
 ];
+
+export const lines = [
+  { id: "JY", name: "Yamanote", color: "#85B82D" },
+  { id: "JC", name: "Chūō", color: "#FF4500" },
+  { id: "JB", name: "Chūō-Sōbu", color: "#FCD405" },
+  { id: "JK", name: "Keihin-Tōhoku", color: "#04BCFB" },
+  { id: "JU", name: "Utsunomiya", color: "#FFA401" },
+  { id: "JT", name: "Chūō", color: "#FFA401" },
+];
